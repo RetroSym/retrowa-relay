@@ -93,3 +93,7 @@ or pm2: `TOKEN=secret pm2 start src/index.js --name retrowa && pm2 save`.
 
 - `src/server.js` HTTP layer (protocol), `src/convert.js` ffmpeg helpers, `src/baileys-backend.js` Baileys glue, `src/store.js` JSON store, `src/config.js`, `src/index.js` (CLI), `src/embedded.js` (Android entry), `src/app.js` (shared startup), `src/logfile.js`.
 - `test/test.js` protocol format tests.
+
+## Credit
+
+If you build on this, a link back to this repository is appreciated.
