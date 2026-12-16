@@ -13,7 +13,7 @@ the phone link is plain HTTP, so the token travels unencrypted (use a VPN/LAN, n
 
 ## Run
 
-    git clone https://github.com/manojanasuri16/retrowa-relay && cd retrowa-relay
+    git clone https://github.com/RetroSym/retrowa-relay && cd retrowa-relay
     npm install
     TOKEN=choose-a-secret npm start
 
